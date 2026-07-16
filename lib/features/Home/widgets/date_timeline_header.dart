@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mypcot_app/core/constants/app_colors.dart';
 
 class DateTimelineHeader extends StatelessWidget {
   final String dateText;
@@ -18,8 +19,7 @@ class DateTimelineHeader extends StatelessWidget {
     this.onCalendarTap,
   });
 
-  static const _navyText = Color(0xFF17233D);
-
+  
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -40,7 +40,7 @@ class DateTimelineHeader extends StatelessWidget {
                 style: const TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 25,
-                  color: _navyText,
+                  color: AppColors.textPrimary,
                 ),
               ),
               Row(

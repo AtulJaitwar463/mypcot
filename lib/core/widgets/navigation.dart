@@ -18,7 +18,7 @@ class NavigationPage extends StatefulWidget {
 }
 
 class _NavigationPageState extends State<NavigationPage> {
-  int _navIndex = 0; // NEW
+  int _navIndex = 0; 
 
 late final List<Widget> _pages;
 

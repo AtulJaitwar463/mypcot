@@ -38,7 +38,7 @@ class DeliveriesBadge extends StatelessWidget {
               ],
             ),
           ),
-          // avatars overflow below the badge's bottom edge
+         
           Positioned(
             left: 20,
             bottom: -50,
